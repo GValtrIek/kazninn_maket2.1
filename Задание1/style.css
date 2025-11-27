@@ -1,0 +1,510 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background: #121212;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+.logo {
+    height: 100%;
+}
+.chat-btn {
+    background: #2c2c2c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 60px;
+}
+.hero-content {
+    gap: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    max-width: 480px;
+}
+.cta-btn {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 30px 70px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.small {
+    font-size: 12px;
+}
+
+.hero-image {
+    width: 377px;
+    height: 651px;
+    background: url('img/Rectangle 16.png') no-repeat center / cover;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.hero-image img {
+    width: 100%; height: 100%;
+    object-fit: cover;  
+    border-radius: 12px; 
+}
+
+.brands-section {
+    padding: 40px;
+    text-align: center;
+}
+.brands-section img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.start-section {
+    text-align: center;
+    padding: 30px;
+}
+.start {
+    color: red;
+    font-size: 14px;
+    margin: 0;
+}
+
+.steps-section {
+    background: #121212;
+    padding: 40px;
+    text-align: center;
+}
+.steps-section h2 {
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.step-card {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 12px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.step-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.step-number {
+    background: #ff4081;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.step-card p {
+    color: #ccc;
+    font-size: 14px;
+    margin: 0;
+}
+
+.why-us-section {
+    background: #121212;
+    padding: 60px;
+    text-align: center;
+}
+.why-us-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+.why-us-container {
+    display: flex;
+    align-items: center;
+    gap: 40px; 
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.video-wrapper {
+    position: relative;
+    width: 377px;
+    height: 651px;
+}
+.gradient-bg {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 417px;
+    height: 691px;
+    background: url('img/Group 146.png') no-repeat center / cover;
+    border-radius: 20px;
+
+}
+.video-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    position: relative;
+
+}
+.content {
+    max-width: 500px;
+    text-align: left;
+}
+.content h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.content p {
+    opacity: 0.4;
+    font-size: 24px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.ads-section {
+    background: #121212;
+    padding: 60px;
+}
+.ads-content-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 130px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.ads-content {
+    max-width: 460px;
+    text-align: left;
+}
+.ads-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.ads-content p {
+    font-size: 24px;
+    opacity: 0.4;
+    margin-bottom: 25px;
+}
+.icons-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+.icon-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.icon-item span {
+    color: #ccc;
+    font-size: 18px;
+}
+.ads-image {
+    width: 558px;
+    height: 659px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.ads-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tiktok-section {
+    background: #121212;
+    padding: 60px;
+}
+.tiktok-content-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tiktok-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.tiktok-content {
+    max-width: 500px;
+    text-align: left;
+}
+.tiktok-content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.tiktok-content p {
+    font-size: 24px;
+    opacity: 0.4;
+    margin-bottom: 15px;
+}
+
+.footer-section {
+    background: #121212;
+}
+.footer-container {
+    padding: 30px 0;
+}
+.footer-divider {
+    border: none;
+    border-top: 1px solid white;
+    margin: 0 0 20px 0;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.footer-content p {
+    margin: 0;
+}
+.footer-icons {
+    height: 24px;
+    object-fit: contain;
+}
+
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  width: 30px;
+  height: 25px;
+  justify-content: space-between;
+}
+
+.burger-menu span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #ff4081;
+}
+
+
+.burger-menu {
+display: flex;
+z-index: 1001;
+}
+
+.nav-menu {
+position: fixed;
+top: 0;
+right: -100%;
+width: 70%;
+height: 100vh;
+background: #1e1e1e;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 40px;
+transition: right 0.3s ease;
+z-index: 1000;
+}
+
+.nav-menu.active {
+right: 0;
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+  border: 2px solid #ff4081;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.close-btn:hover {
+  color: #ff4081;
+}
+
+.modal-content h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.modal-content p {
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-form input {
+  padding: 15px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background: #121212;
+  color: white;
+  font-size: 16px;
+}
+
+.modal-form input:focus {
+  border-color: #ff4081;
+  outline: none;
+}
+
+.modal-form button {
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.modal-form button:hover {
+  background: #e91e63;
+}
+
+@media (max-width: 768px) {
+  .hero-content,
+  .why-us-container,
+  .ads-content-wrapper,
+  .tiktok-content-wrapper,
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+    max-width: 100%;
+  }
+
+  .steps-container {
+    gap: 15px;
+  }
+
+  .step-card {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .icons-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .icon-item {
+    align-items: center;
+  }
+
+  .icon-item span {
+    text-align: center;
+  }
+
+  .hero-image,
+  .ads-image,
+  .tiktok-image,
+  .video-wrapper {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+  }
+}
